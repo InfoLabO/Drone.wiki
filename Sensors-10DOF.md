@@ -5,3 +5,6 @@ In AdaFruit library, the include of math lib has wring case. To fix it, it is re
 - #include <Math.h>
 + #include <math.h>
 ```
+
+to get position vector of drone we use the fucntion of AdaFruit libs :
+10DOF.getMagOriantation();
